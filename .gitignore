@@ -54,3 +54,13 @@ site/
 .cache/
 server.log
 test-new-api-key.js
+
+# Additional secret patterns
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+**/secrets/
+**/credentials/

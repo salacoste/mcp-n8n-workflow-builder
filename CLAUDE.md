@@ -42,7 +42,7 @@ npm run docs:dev
 - `N8NWorkflowServer` class implements the MCP server
 - Handles tool calls, resource requests, prompts, and notifications
 - Can run in two modes: MCP subprocess (stdin/stdout) or standalone HTTP mode
-- Registers 23 MCP tools for workflow, execution, tag, and credential management
+- Registers the MCP tools for workflow, execution, tag, and credential management (see the `ListTools` handler for the current list)
 
 **Configuration Layer (`src/config/`)**
 - `ConfigLoader` - Singleton that loads config from `.config.json` (multi-instance) or `.env` (single instance fallback)
